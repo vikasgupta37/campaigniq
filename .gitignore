@@ -1,0 +1,17 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+# Local runs and generated submissions
+.campaigniq/
+/log.txt
+/agent-trace/
+/*.zip
+/output.csv
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
